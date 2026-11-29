@@ -1,84 +1,4 @@
 ts,source,query,ok,items,error
-2026-11-28T14:50:53+00:00,Telegram,pelandobr?dualsense,1,20,
-2026-11-28T14:50:55+00:00,Telegram,cjpromos?ps5,1,20,
-2026-11-28T14:50:57+00:00,Telegram,cjpromos?playstation 5,1,20,
-2026-11-28T14:50:59+00:00,Telegram,cjpromos?dualsense,1,20,
-2026-11-28T14:51:01+00:00,KaBuM!,ps5-slim,1,8,
-2026-11-28T14:51:03+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,8,
-2026-11-28T14:51:04+00:00,KaBuM!,playstation-5-pro,1,8,
-2026-11-28T14:51:06+00:00,KaBuM!,controle-dualsense,1,25,
-2026-11-28T14:55:08+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
-2026-11-28T14:55:09+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
-2026-11-28T14:55:11+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
-2026-11-28T14:55:12+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
-2026-11-28T14:55:14+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
-2026-11-28T14:55:15+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
-2026-11-28T14:55:17+00:00,Telegram,pelandobr?ps5,1,20,
-2026-11-28T14:55:19+00:00,Telegram,pelandobr?playstation 5,1,20,
-2026-11-28T14:55:21+00:00,Telegram,pelandobr?dualsense,1,20,
-2026-11-28T14:55:24+00:00,Telegram,cjpromos?ps5,1,20,
-2026-11-28T14:55:26+00:00,Telegram,cjpromos?playstation 5,1,20,
-2026-11-28T14:55:28+00:00,Telegram,cjpromos?dualsense,1,20,
-2026-11-28T14:55:29+00:00,KaBuM!,ps5-slim,1,8,
-2026-11-28T14:55:31+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,8,
-2026-11-28T14:55:33+00:00,KaBuM!,playstation-5-pro,1,8,
-2026-11-28T14:55:35+00:00,KaBuM!,controle-dualsense,1,25,
-2026-11-28T14:59:37+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
-2026-11-28T14:59:38+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
-2026-11-28T14:59:40+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
-2026-11-28T14:59:41+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
-2026-11-28T14:59:43+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
-2026-11-28T14:59:44+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
-2026-11-28T14:59:46+00:00,Telegram,pelandobr?ps5,1,20,
-2026-11-28T14:59:48+00:00,Telegram,pelandobr?playstation 5,1,20,
-2026-11-28T14:59:50+00:00,Telegram,pelandobr?dualsense,1,20,
-2026-11-28T14:59:53+00:00,Telegram,cjpromos?ps5,1,20,
-2026-11-28T14:59:55+00:00,Telegram,cjpromos?playstation 5,1,20,
-2026-11-28T14:59:57+00:00,Telegram,cjpromos?dualsense,1,20,
-2026-11-28T14:59:59+00:00,KaBuM!,ps5-slim,1,8,
-2026-11-28T15:00:01+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,8,
-2026-11-28T15:00:02+00:00,KaBuM!,playstation-5-pro,1,8,
-2026-11-28T15:00:04+00:00,KaBuM!,controle-dualsense,1,25,
-2026-11-28T15:00:16+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
-2026-11-28T15:00:18+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
-2026-11-28T15:00:19+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
-2026-11-28T15:00:21+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
-2026-11-28T15:00:22+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
-2026-11-28T15:00:24+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
-2026-11-28T15:00:26+00:00,Telegram,pelandobr?ps5,1,20,
-2026-11-28T15:00:28+00:00,Telegram,pelandobr?playstation 5,1,20,
-2026-11-28T15:00:30+00:00,Telegram,pelandobr?dualsense,1,20,
-2026-11-28T15:00:32+00:00,Telegram,cjpromos?ps5,1,20,
-2026-11-28T15:00:34+00:00,Telegram,cjpromos?playstation 5,1,20,
-2026-11-28T15:00:36+00:00,Telegram,cjpromos?dualsense,1,20,
-2026-11-28T15:00:39+00:00,KaBuM!,ps5-slim,1,8,
-2026-11-28T15:00:40+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,8,
-2026-11-28T15:00:42+00:00,KaBuM!,playstation-5-pro,1,8,
-2026-11-28T15:00:44+00:00,KaBuM!,controle-dualsense,1,25,
-2026-11-28T15:04:46+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
-2026-11-28T15:04:47+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
-2026-11-28T15:04:49+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
-2026-11-28T15:04:50+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
-2026-11-28T15:04:52+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
-2026-11-28T15:04:53+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
-2026-11-28T15:04:55+00:00,Telegram,pelandobr?ps5,1,20,
-2026-11-28T15:04:57+00:00,Telegram,pelandobr?playstation 5,1,20,
-2026-11-28T15:04:59+00:00,Telegram,pelandobr?dualsense,1,20,
-2026-11-28T15:05:02+00:00,Telegram,cjpromos?ps5,1,20,
-2026-11-28T15:05:04+00:00,Telegram,cjpromos?playstation 5,1,20,
-2026-11-28T15:05:06+00:00,Telegram,cjpromos?dualsense,1,20,
-2026-11-28T15:05:08+00:00,KaBuM!,ps5-slim,1,8,
-2026-11-28T15:05:09+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,8,
-2026-11-28T15:05:11+00:00,KaBuM!,playstation-5-pro,1,8,
-2026-11-28T15:05:13+00:00,KaBuM!,controle-dualsense,1,25,
-2026-11-28T15:09:15+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
-2026-11-28T15:09:16+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
-2026-11-28T15:09:18+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
-2026-11-28T15:09:19+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
-2026-11-28T15:09:21+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
-2026-11-28T15:09:22+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
-2026-11-28T15:09:24+00:00,Telegram,pelandobr?ps5,1,20,
-2026-11-28T15:09:26+00:00,Telegram,pelandobr?playstation 5,1,20,
 2026-11-28T15:09:28+00:00,Telegram,pelandobr?dualsense,1,20,
 2026-11-28T15:09:30+00:00,Telegram,cjpromos?ps5,1,20,
 2026-11-28T15:09:33+00:00,Telegram,cjpromos?playstation 5,1,20,
@@ -4999,3 +4919,83 @@ ts,source,query,ok,items,error
 2026-11-29T11:19:45+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,9,
 2026-11-29T11:19:47+00:00,KaBuM!,playstation-5-pro,1,9,
 2026-11-29T11:19:48+00:00,KaBuM!,controle-dualsense,1,26,
+2026-11-29T11:20:10+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
+2026-11-29T11:20:12+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
+2026-11-29T11:20:13+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
+2026-11-29T11:20:15+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
+2026-11-29T11:20:16+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
+2026-11-29T11:20:18+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
+2026-11-29T11:20:20+00:00,Telegram,pelandobr?ps5,1,20,
+2026-11-29T11:20:23+00:00,Telegram,pelandobr?playstation 5,1,20,
+2026-11-29T11:20:25+00:00,Telegram,pelandobr?dualsense,1,20,
+2026-11-29T11:20:28+00:00,Telegram,cjpromos?ps5,1,20,
+2026-11-29T11:20:30+00:00,Telegram,cjpromos?playstation 5,1,20,
+2026-11-29T11:20:33+00:00,Telegram,cjpromos?dualsense,1,20,
+2026-11-29T11:20:35+00:00,KaBuM!,ps5-slim,1,9,
+2026-11-29T11:20:37+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,9,
+2026-11-29T11:20:39+00:00,KaBuM!,playstation-5-pro,1,9,
+2026-11-29T11:20:41+00:00,KaBuM!,controle-dualsense,1,26,
+2026-11-29T11:24:42+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
+2026-11-29T11:24:44+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
+2026-11-29T11:24:45+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
+2026-11-29T11:24:47+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
+2026-11-29T11:24:48+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
+2026-11-29T11:24:50+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
+2026-11-29T11:24:52+00:00,Telegram,pelandobr?ps5,1,20,
+2026-11-29T11:24:55+00:00,Telegram,pelandobr?playstation 5,1,20,
+2026-11-29T11:24:57+00:00,Telegram,pelandobr?dualsense,1,20,
+2026-11-29T11:25:00+00:00,Telegram,cjpromos?ps5,1,20,
+2026-11-29T11:25:02+00:00,Telegram,cjpromos?playstation 5,1,20,
+2026-11-29T11:25:05+00:00,Telegram,cjpromos?dualsense,1,20,
+2026-11-29T11:25:07+00:00,KaBuM!,ps5-slim,1,9,
+2026-11-29T11:25:09+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,9,
+2026-11-29T11:25:11+00:00,KaBuM!,playstation-5-pro,1,9,
+2026-11-29T11:25:13+00:00,KaBuM!,controle-dualsense,1,26,
+2026-11-29T11:29:15+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
+2026-11-29T11:29:16+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
+2026-11-29T11:29:18+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
+2026-11-29T11:29:19+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
+2026-11-29T11:29:21+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
+2026-11-29T11:29:22+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
+2026-11-29T11:29:25+00:00,Telegram,pelandobr?ps5,1,20,
+2026-11-29T11:29:27+00:00,Telegram,pelandobr?playstation 5,1,20,
+2026-11-29T11:29:30+00:00,Telegram,pelandobr?dualsense,1,20,
+2026-11-29T11:29:32+00:00,Telegram,cjpromos?ps5,1,20,
+2026-11-29T11:29:35+00:00,Telegram,cjpromos?playstation 5,1,20,
+2026-11-29T11:29:37+00:00,Telegram,cjpromos?dualsense,1,20,
+2026-11-29T11:29:39+00:00,KaBuM!,ps5-slim,1,9,
+2026-11-29T11:29:41+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,9,
+2026-11-29T11:29:43+00:00,KaBuM!,playstation-5-pro,1,9,
+2026-11-29T11:29:45+00:00,KaBuM!,controle-dualsense,1,26,
+2026-11-29T11:33:46+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
+2026-11-29T11:33:48+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
+2026-11-29T11:33:50+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
+2026-11-29T11:33:51+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
+2026-11-29T11:33:53+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
+2026-11-29T11:33:54+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
+2026-11-29T11:33:57+00:00,Telegram,pelandobr?ps5,1,20,
+2026-11-29T11:33:59+00:00,Telegram,pelandobr?playstation 5,1,20,
+2026-11-29T11:34:02+00:00,Telegram,pelandobr?dualsense,1,20,
+2026-11-29T11:34:04+00:00,Telegram,cjpromos?ps5,1,20,
+2026-11-29T11:34:06+00:00,Telegram,cjpromos?playstation 5,1,20,
+2026-11-29T11:34:09+00:00,Telegram,cjpromos?dualsense,1,20,
+2026-11-29T11:34:11+00:00,KaBuM!,ps5-slim,1,9,
+2026-11-29T11:34:13+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,9,
+2026-11-29T11:34:16+00:00,KaBuM!,playstation-5-pro,1,9,
+2026-11-29T11:34:17+00:00,KaBuM!,controle-dualsense,1,26,
+2026-11-29T11:38:19+00:00,Pelando,ps5 slim,0,0,https://www.pelando.com.br/busca/ps5%20slim -> HTTP 403
+2026-11-29T11:38:20+00:00,Pelando,ps5 midia fisica,0,0,https://www.pelando.com.br/busca/ps5%20midia%20fisica -> HTTP 403
+2026-11-29T11:38:22+00:00,Pelando,playstation 5 disk,0,0,https://www.pelando.com.br/busca/playstation%205%20disk -> HTTP 403
+2026-11-29T11:38:23+00:00,Pelando,playstation 5 leitor,0,0,https://www.pelando.com.br/busca/playstation%205%20leitor -> HTTP 403
+2026-11-29T11:38:25+00:00,Pelando,ps5 pro,0,0,https://www.pelando.com.br/busca/ps5%20pro -> HTTP 403
+2026-11-29T11:38:27+00:00,Pelando,dualsense,0,0,https://www.pelando.com.br/busca/dualsense -> HTTP 403
+2026-11-29T11:38:29+00:00,Telegram,pelandobr?ps5,1,20,
+2026-11-29T11:38:31+00:00,Telegram,pelandobr?playstation 5,1,20,
+2026-11-29T11:38:34+00:00,Telegram,pelandobr?dualsense,1,20,
+2026-11-29T11:38:36+00:00,Telegram,cjpromos?ps5,1,20,
+2026-11-29T11:38:39+00:00,Telegram,cjpromos?playstation 5,1,20,
+2026-11-29T11:38:41+00:00,Telegram,cjpromos?dualsense,1,20,
+2026-11-29T11:38:44+00:00,KaBuM!,ps5-slim,1,9,
+2026-11-29T11:38:46+00:00,KaBuM!,playstation-5-slim-midia-fisica,1,9,
+2026-11-29T11:38:48+00:00,KaBuM!,playstation-5-pro,1,9,
+2026-11-29T11:38:50+00:00,KaBuM!,controle-dualsense,1,26,
